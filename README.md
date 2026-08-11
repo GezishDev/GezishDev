@@ -101,7 +101,7 @@ I'm a **Computer Science student at Jimma University**, graduating in **2027**, 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GezishDev&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=GezishDev&theme=tokyonight" />
 </p>
 
 <!--
