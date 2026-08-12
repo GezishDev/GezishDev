@@ -96,8 +96,8 @@ I'm a **Computer Science student at Jimma University**, graduating in **2027**, 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GezishDev&show_icons=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GezishDev&layout=compact&theme=tokyonight" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=GezishDev&show_icons=true&theme=tokyonight" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GezishDev&layout=compact&theme=tokyonight" />
 </p>
 
 <p align="center">
@@ -105,11 +105,16 @@ I'm a **Computer Science student at Jimma University**, graduating in **2027**, 
 </p>
 
 <!--
-  Note: the stats card only counts PUBLIC repos.
-  To include private repo activity, deploy your own copy of
-  github-readme-stats (https://github.com/anuraghazra/github-readme-stats)
-  with a Personal Access Token (`repo` scope), then point the image URLs
-  at your own instance with `&count_private=true`.
+  Using github-stats-extended (github-stats-extended.vercel.app), the actively
+  maintained successor to github-readme-stats, since the original public
+  instance has been unreliable / rate-limited recently. Same parameters work
+  on both, so switching back is a one-line change if needed.
+
+  Note: the stats card only counts PUBLIC repos. To include private repo
+  activity, self-host your own instance (see docs at
+  github.com/stats-organization/github-stats-extended) with a Personal
+  Access Token (`repo` scope), then point the image URLs at your own
+  deployment with `&count_private=true`.
 -->
 
 ---
